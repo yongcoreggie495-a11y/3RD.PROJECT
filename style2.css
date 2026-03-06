@@ -1,0 +1,175 @@
+h1{
+       text-align: center;
+       background-color: rgb(98, 43, 226);
+       
+       }
+     body{
+        line-height: 2;
+        background: linear-gradient(rgb(252, 251, 251), blueviolet);
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+     }
+     .nav{
+        
+      position:absolute;
+      left:1000px;
+      top:90px;
+      font-size: 20px;
+      justify-content: space-around;
+     }
+     #hobbies{
+       margin-left: 60px;
+     }
+     .sect1{
+        border-width: 1px;
+        background-color: white;
+      border-radius: 10px 10px 10px 10px;
+      position: absolute;
+      top:171px;
+      left:70px;        
+     }
+     .border1{
+        border: solid;
+        border-width: 1px;
+     }
+     #unordered{
+      position:absolute;
+      left:100px;
+      bottom:160px;
+     }
+     #a1{
+      text-decoration: none;
+      color: black;
+      padding: 7px;
+      border-radius: 5px;
+      background-color: blueviolet;
+      border-radius: 5px;
+      transition: background-color 0.25s;
+     }
+     #a1:hover{
+      background-color: rgb(180, 121, 235);
+     }
+     #a2{
+      text-decoration: none;
+      color:black;
+      padding: 7px;
+      border-radius: 5px;
+      background-color:blueviolet;
+      border-radius: 5px;
+      transition: background-color 0.25s;
+     }
+     #a2:hover{
+      background-color: rgb(180, 121, 235);
+     }
+     #name{
+      position: absolute;
+      top:60px;
+      left:600px;
+     }
+     .grade{
+      background-color: white;
+        border-radius: 10px;
+        padding-top: 1000px;
+        border-width: px;
+        padding:30px;
+      position: absolute;
+      left:170px;
+      right:20px;
+      top:170px;
+      margin-left: 400px;
+     }
+     #portal{
+      position: absolute;
+      bottom:620px;
+      left:230px;
+     }
+     .table1{
+      position: absolute;
+      top:640px;
+      left:90px;
+     }
+    #hobby{
+        background-color: white;
+    }
+     #likes{
+        position: absolute;
+        left: 50px;
+        bottom:138px;
+     }
+     #l1{
+      transition: background-color 0.25s;
+     }
+     #l1:hover{
+      color:blueviolet;
+     }
+     #l2{
+       transition: background-color 0.25s;
+     }
+     #l2:hover{
+        color:blueviolet;
+     }
+     #l3{
+       transition: background-color 0.25s;
+     }
+     #l3:hover{
+       color:blueviolet;
+     }
+     #l4{
+        transition: background-color 0.25s;
+     }
+     #l4:hover{
+       color:blueviolet;
+     }
+     #l5{
+        transition: background-color 0.25s;
+     }
+     #l5:hover{
+       color: blueviolet;
+     }
+     #l6{
+        transition: background-color 0.25s;
+     }
+     #l6:hover{
+       color: blueviolet;
+     }
+     #l7{
+        transition: background-color 0.25s;
+     }
+     #l7:hover{
+       color:blueviolet;
+     }
+     #l8{
+        transition: background-color 0.25s;
+     }
+     #l8:hover{
+        color: blueviolet;
+     }
+     #l9{
+        transition: background-color 0.25s;
+     }
+     #l9:hover{
+       color: blueviolet;
+     }
+     #hob{
+      
+      transition: background-color 0.25s;
+     }
+     #hob:hover{
+         background-color: rgb(64, 52, 231);
+     }
+     #header{
+        background-color: rgb(92, 99, 92);
+     }
+     #grades{
+        transition: background-color 0.25s;
+     }
+     #grades:hover{
+        background-color: rgb(8, 245, 8);
+     }
+     #sigh{
+        transition: background-color 0.25s;
+     }
+     #sigh:hover{
+        background-color: rgb(253, 253, 12);
+     }
+     
